@@ -1,0 +1,26 @@
+# Zależności i artefakty budowania
+node_modules/
+dist/
+*.wgt
+
+# Zrzuty ruchu i pliki wrażliwe (mogą zawierać hasła, tokeny i ciasteczka)
+*.har
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+author-signature.xml
+signature*.xml
+
+# Pliki systemowe, logi i konfiguracja IDE
+.DS_Store
+Thumbs.db
+*.log
+npm-debug.log*
+.vscode/
+.idea/
+.tproject
+.project
+.settings/
